@@ -1,0 +1,14 @@
+CONCLUSIONES DEL EJERCICIO
+--------------------------
+
+1. Serenity BDD con Screenplay permitió estructurar la automatización de manera ordenada, desacoplando
+    las responsabilidades entre Tasks, Questions e Interfaces.
+
+2. El flujo de compra se pudo automatizar completamente: autenticación, selección de productos,
+    visualización del carrito, llenado del formulario y verificación del mensaje final.
+
+3. La implementación es fácil de mantener debido al uso de clases separadas por acciones. Si se requiere
+    agregar nuevos pasos o productos, solo es necesario extender las Tasks existentes.
+
+4. Serenity genera automáticamente reportes detallados de pasos, capturas de pantalla y métricas de
+    ejecución sin configuraciones adicionales.
